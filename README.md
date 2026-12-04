@@ -143,3 +143,7 @@ npm run serve
 ⭐ **[Star](https://github.com/yk445kauod-coder/DDS/stargazers)** | 🍴 **[Fork](https://github.com/yk445kauod-coder/DDS/fork)**
 
 </div>
+
+---
+
+Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
